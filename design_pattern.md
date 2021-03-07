@@ -14,8 +14,18 @@
 *  structGuns 則是定義不同的延伸 struct, 用以複寫不同的 function, 並用同一個 interface 包裝，就可以照字串去得到不同延伸類型了
 *  最後使用 go run script/factory_method/* 測試
 
+## Abstract Factory
+
+算是在多個 Factory 中間又加了一層來分開不同的工廠也可以共用一樣的物件, 有點像是2x2 的物件對應方式
+
+### coding of Abstract Factory
+
+*  也是先用 main 去寫出最後需要的界面
+*  
+
 # Reference
 
 *  [design-patterns/factory-method](https://refactoring.guru/design-patterns/factory-method)
+*  [how-to-write-packages-in-go](https://www.digitalocean.com/community/tutorials/how-to-write-packages-in-go)
 
 # Note
