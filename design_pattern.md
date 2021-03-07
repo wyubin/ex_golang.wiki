@@ -21,7 +21,9 @@
 ### coding of Abstract Factory
 
 *  也是先用 main 去寫出最後需要的界面
-*  
+*  先用 gunFactory.go 寫出主界面，makeBullet, makeBase
+*  再用 bullet.go base.go 寫出這兩種產品會有的屬性
+*  最後分別用 ak47.go 及 musket.go 這兩個抽象的工廠把 makeBullet, makeBase 寫出來
 
 # Reference
 
