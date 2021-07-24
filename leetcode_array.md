@@ -43,4 +43,6 @@
 # Two Sum
 - 會給一個 target int，輸出在 array 中那兩個 index 的 sum == target 就可以
 - 可以用一個 hash 來做暫存，key 存 target - array[ind] 作為 key，就可以在之後搜尋 hash 裡面有沒有相對解答
-- 
+
+# Valid Sudoku
+- 可以用空間換取時間
